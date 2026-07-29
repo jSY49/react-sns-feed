@@ -1,5 +1,5 @@
-import type { Post } from '../../types';
-import LikeButton from '../LikeButton/LikeButton';
+import type { Post } from '../types';
+import LikeButton from '../components/LikeButton';
 import styles from './PostCard.module.css';
 
 interface PostCardProps {
