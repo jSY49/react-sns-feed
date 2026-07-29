@@ -4,7 +4,6 @@ import PostCard from '../components/PostCard';
 import PostForm from '../components/PostForm';
 import type { Post } from '../types';
 import styles from './Feed.module.css';
-import PostForm from '../components/PostForm';
 
 function Feed() {
     const{

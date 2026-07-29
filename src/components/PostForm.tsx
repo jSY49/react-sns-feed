@@ -1,5 +1,6 @@
 import {useForm} from "react-hook-form";
 import {useCreatePost} from "../hooks/useCreatePost.ts";
+import styles from "./PostForm.module.css"
 
 interface PostFormData {
     content: string;
