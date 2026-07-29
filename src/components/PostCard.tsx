@@ -1,4 +1,5 @@
 import type { Post } from '../types';
+import CommentSection from './CommentSection';
 import styles from './PostCard.module.css';
 interface PostCardProps {
     post: Post;
@@ -36,6 +37,10 @@ function PostCard({ post }: PostCardProps) {
                     💬{post.commentCount}
                 </button>
             </div>
+
+            {/* postCard 에 COmmentSection 추가 */}
+            <CommentSection postId={post.id}/>
+
         </article>
     );
 }
