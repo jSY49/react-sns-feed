@@ -1,5 +1,6 @@
 import type { Post } from '../types';
 import LikeButton from '../components/LikeButton';
+import CommentSection from './CommentSection';
 import styles from './PostCard.module.css';
 
 interface PostCardProps {
@@ -53,6 +54,7 @@ function PostCard({ post }: PostCardProps) {
                 </button>
             </div>
 
+            <CommentSection postId={post.id}/>
         </article>
     );
 }
