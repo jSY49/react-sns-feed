@@ -1,4 +1,4 @@
-import { useLikePost } from '../../hooks/useLikePost';
+import { useLikePost } from '../hooks/useLikePost';
 import styles from './LikeButton.module.css';
 
 interface LikeButtonProps {
@@ -22,5 +22,4 @@ function LikeButton({ postId, likes, isLiked }: LikeButtonProps) {
         </button>
     );
 }
-
 export default LikeButton;
