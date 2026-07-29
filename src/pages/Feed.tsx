@@ -1,16 +1,17 @@
 import { usePosts } from '../hooks/usePosts';
 import PostCard from '../components/PostCard';
 import styles from './Feed.module.css';
+import PostForm from '../components/PostForm';
 
 function Feed() {
 
     const { data, isLoading, error } = usePosts(1);
+    
     if (isLoading) {
         return (
             <div className={styles.loading}>
                 <div className={styles.spinner}></div>
-                <p>
-                    로딩중...</p>
+                <p>로딩중...</p>
             </div>
         );
     }
@@ -29,6 +30,8 @@ function Feed() {
             <div className={styles.header}>
                 <h1>피드</h1>
             </div>
+
+            <PostForm />
 
             <div className={styles.posts}>
                 {data?.posts.map(post => (
